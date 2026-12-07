@@ -1,0 +1,13 @@
+- name: Provision Host Environment
+  hosts: localhost
+  vars_files:
+    - "vars/packages.yml"
+  tasks:
+    - name: Install Linux packages
+      ansible.builtin.package:
+        name: >-
+          {{ linux_common_packages
+          + linux_distro_packages[ansible_facts['distribution']] }}
+        state: present
+      become: true
+      when: ansible_facts['system'] == "Linux"

@@ -1,0 +1,22 @@
+{
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "editor.rulers": [100],
+  "yaml.validate": true,
+  "yaml.format.enable": true,
+  "ansible.validation.enabled": true,
+  "ansible.lightspeed.enabled": false,
+  "files.associations": {
+    "**/defaults/**/*.yml": "yaml",
+    "**/defaults/**/*.yaml": "yaml",
+    "**/vars/**/*.yml": "yaml",
+    "**/vars/**/*.yaml": "yaml",
+    "**/group_vars/**/*.yml": "yaml",
+    "**/group_vars/**/*.yaml": "yaml",
+    "**/host_vars/**/*.yml": "yaml",
+    "**/host_vars/**/*.yaml": "yaml",
+    "**/templates/**/*.j2": "ansible-jinja"
+  },
+  "git.repositoryScanMaxDepth": 5,
+  "terminal.integrated.enablePersistentSessions": false
+}

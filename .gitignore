@@ -1,0 +1,11 @@
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Project Specific
+.venv/

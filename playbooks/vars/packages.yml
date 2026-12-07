@@ -1,0 +1,34 @@
+---
+linux_common_packages:
+  - "ansible"
+  - "btop"
+  - "curl"
+  - "git"
+  - "htop"
+  - "iperf3"
+  - "jq"
+  - "mtr"
+  - "nmap"
+  - "unzip"
+  - "zsh"
+
+linux_distro_packages:
+  Archlinux: []
+  Debian: []
+  Fedora: []
+  Ubuntu: []
+
+homebrew_common_packages:
+  - "bat"
+  - "fastfetch"
+  - "fd"
+  - "fzf"
+  - "gh"
+  - "pipx"
+  - "ripgrep"
+  - "starship"
+  - "tea"
+  - "tealdeer"
+  - "tmux"
+  - "uv"
+  - "zoxide"
